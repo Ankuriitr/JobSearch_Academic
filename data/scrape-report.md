@@ -1,6 +1,6 @@
-# Scrape report, 2026-12-04
+# Scrape report, 2026-12-05
 
-Checked 105 listings: 28 updated automatically, 0 confirmed unchanged, 39 need your review, 38 could not be read.
+Checked 105 listings: 28 updated automatically, 0 confirmed unchanged, 41 need your review, 36 could not be read.
 
 ## Needs your review
 
@@ -28,9 +28,11 @@ Checked 105 listings: 28 updated automatically, 0 confirmed unchanged, 39 need y
 - **NIT Meghalaya**: recruitment page found but no last date or rolling wording
 - **VNIT Nagpur**: recruitment page found but no last date or rolling wording
 - **NIT Patna**: recruitment page found but no last date or rolling wording
+- **NIT Raipur**: recruitment page found but no last date or rolling wording
 - **NIT Silchar**: recruitment page found but no last date or rolling wording
 - **NIT Tiruchirappalli**: rolling advertisement, but its latest cut-off date (2026-08-14) has passed; check whether it is still open
 - **University of Allahabad**: recruitment page found but no last date or rolling wording
+- **Babasaheb Bhimrao Ambedkar University**: recruitment page found but no last date or rolling wording
 - **Maulana Azad National Urdu University**: recruitment page found but no last date or rolling wording
 - **Pondicherry University**: recruitment page found but no last date or rolling wording
 - **Mizoram University**: last date 2026-12-11 read from the advertisement (site has a broken security certificate, so not applied automatically)
@@ -66,7 +68,7 @@ Checked 105 listings: 28 updated automatically, 0 confirmed unchanged, 39 need y
 - **NITK Surathkal**: last date 2026-06-02 read from the advertisement
 - **NIT Uttarakhand**: last date 2026-12-04 read from the advertisement
 - **Jawaharlal Nehru University**: last date 2026-12-14 read from the advertisement
-- **Indira Gandhi National Open University**: last date 2026-12-11 read from the advertisement
+- **Indira Gandhi National Open University**: last date 2026-12-05 read from the advertisement
 - **University of Hyderabad**: last date 2026-12-31 read from the advertisement
 - **Assam University**: rolling advertisement
 - **Manipur University**: last date 2026-12-05 read from the advertisement
@@ -83,7 +85,7 @@ Checked 105 listings: 28 updated automatically, 0 confirmed unchanged, 39 need y
 - **IIT Jammu**: saved recruitment link did not work (no readable content); no faculty recruitment page found from the homepage
 - **NIT Agartala**: no faculty recruitment page found from the homepage
 - **NIT Andhra Pradesh**: no faculty recruitment page found from the homepage
-- **NIT Arunachal Pradesh**: no faculty recruitment page found from the homepage
+- **NIT Arunachal Pradesh**: homepage did not load (HTTP 522)
 - **NIT Delhi**: no faculty recruitment page found from the homepage
 - **NIT Durgapur**: no faculty recruitment page found from the homepage
 - **NIT Jalandhar**: no faculty recruitment page found from the homepage
@@ -91,20 +93,18 @@ Checked 105 listings: 28 updated automatically, 0 confirmed unchanged, 39 need y
 - **NIT Manipur**: homepage did not load (HTTP 404)
 - **NIT Nagaland**: no faculty recruitment page found from the homepage
 - **NIT Puducherry**: no faculty recruitment page found from the homepage
-- **NIT Raipur**: saved recruitment link did not work (ReadTimeout); homepage did not load (ReadTimeout)
 - **NIT Srinagar**: no faculty recruitment page found from the homepage
 - **NIT Warangal**: no faculty recruitment page found from the homepage
 - **University of Delhi**: saved recruitment link did not work (HTTP 403); homepage did not load (HTTP 403)
 - **Jamia Millia Islamia**: no faculty recruitment page found from the homepage
 - **Banaras Hindu University**: no faculty recruitment page found from the homepage
 - **Aligarh Muslim University**: no faculty recruitment page found from the homepage
-- **Babasaheb Bhimrao Ambedkar University**: saved recruitment link did not work (HTTP 502); homepage did not load (HTTP 502)
-- **English and Foreign Languages University**: homepage did not load (HTTP 403)
+- **English and Foreign Languages University**: homepage did not load (ConnectionError)
 - **Visva-Bharati**: no faculty recruitment page found from the homepage
 - **Tezpur University**: no faculty recruitment page found from the homepage
 - **North-Eastern Hill University**: no faculty recruitment page found from the homepage
 - **Nagaland University**: no faculty recruitment page found from the homepage
-- **Sikkim University**: homepage did not load (ConnectTimeout)
+- **Sikkim University**: no faculty recruitment page found from the homepage
 - **Tripura University**: no faculty recruitment page found from the homepage
 - **Central University of Haryana**: no faculty recruitment page found from the homepage
 - **Central University of Himachal Pradesh**: no faculty recruitment page found from the homepage
