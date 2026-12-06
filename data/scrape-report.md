@@ -1,13 +1,12 @@
-# Scrape report, 2026-12-05
+# Scrape report, 2026-12-06
 
-Checked 105 listings: 28 updated automatically, 0 confirmed unchanged, 41 need your review, 36 could not be read.
+Checked 105 listings: 28 updated automatically, 0 confirmed unchanged, 40 need your review, 37 could not be read.
 
 ## Needs your review
 
 - **IIT Kharagpur**: recruitment page found but no last date or rolling wording
 - **IIT Bombay**: recruitment page found but no last date or rolling wording
 - **IIT Roorkee**: rolling advertisement, but its latest cut-off date (2026-01-22) has passed; check whether it is still open
-- **IIT Bhubaneswar**: rolling advertisement, but its latest cut-off date (2025-07-31) has passed; check whether it is still open
 - **IIT Hyderabad**: recruitment page found but no last date or rolling wording
 - **IIT Jodhpur**: rolling advertisement (site has a broken security certificate, so not applied automatically)
 - **IIT Mandi**: recruitment page found but no last date or rolling wording
@@ -69,7 +68,7 @@ Checked 105 listings: 28 updated automatically, 0 confirmed unchanged, 41 need y
 - **NIT Uttarakhand**: last date 2026-12-04 read from the advertisement
 - **Jawaharlal Nehru University**: last date 2026-12-14 read from the advertisement
 - **Indira Gandhi National Open University**: last date 2026-12-05 read from the advertisement
-- **University of Hyderabad**: last date 2026-12-31 read from the advertisement
+- **University of Hyderabad**: last date 2026-12-21 read from the advertisement
 - **Assam University**: rolling advertisement
 - **Manipur University**: last date 2026-12-05 read from the advertisement
 - **Central University of Punjab**: last date 2026-11-30 read from the advertisement
@@ -79,13 +78,14 @@ Checked 105 listings: 28 updated automatically, 0 confirmed unchanged, 41 need y
 
 ## Could not be read
 
+- **IIT Bhubaneswar**: saved recruitment link did not work (ReadTimeout); homepage did not load (ReadTimeout)
 - **IIT Patna**: saved recruitment link did not work (HTTP 404); no faculty recruitment page found from the homepage
 - **IIT Ropar**: saved recruitment link did not work (no readable content); no faculty recruitment page found from the homepage
 - **IIT Tirupati**: saved recruitment link did not work (no readable content); no faculty recruitment page found from the homepage
 - **IIT Jammu**: saved recruitment link did not work (no readable content); no faculty recruitment page found from the homepage
 - **NIT Agartala**: no faculty recruitment page found from the homepage
 - **NIT Andhra Pradesh**: no faculty recruitment page found from the homepage
-- **NIT Arunachal Pradesh**: homepage did not load (HTTP 522)
+- **NIT Arunachal Pradesh**: no faculty recruitment page found from the homepage
 - **NIT Delhi**: no faculty recruitment page found from the homepage
 - **NIT Durgapur**: no faculty recruitment page found from the homepage
 - **NIT Jalandhar**: no faculty recruitment page found from the homepage
