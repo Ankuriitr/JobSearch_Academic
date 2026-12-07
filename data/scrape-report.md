@@ -1,4 +1,4 @@
-# Scrape report, 2026-12-06
+# Scrape report, 2026-12-07
 
 Checked 105 listings: 28 updated automatically, 0 confirmed unchanged, 40 need your review, 37 could not be read.
 
@@ -7,11 +7,11 @@ Checked 105 listings: 28 updated automatically, 0 confirmed unchanged, 40 need y
 - **IIT Kharagpur**: recruitment page found but no last date or rolling wording
 - **IIT Bombay**: recruitment page found but no last date or rolling wording
 - **IIT Roorkee**: rolling advertisement, but its latest cut-off date (2026-01-22) has passed; check whether it is still open
+- **IIT Bhubaneswar**: rolling advertisement, but its latest cut-off date (2025-07-31) has passed; check whether it is still open
 - **IIT Hyderabad**: recruitment page found but no last date or rolling wording
 - **IIT Jodhpur**: rolling advertisement (site has a broken security certificate, so not applied automatically)
 - **IIT Mandi**: recruitment page found but no last date or rolling wording
 - **IIT Bhilai**: recruitment page found but no last date or rolling wording
-- **IIT Goa**: rolling advertisement, but its latest cut-off date (2026-04-15) has passed; check whether it is still open
 - **IISc Bengaluru**: recruitment page found but no last date or rolling wording
 - **IISER Pune**: recruitment page found but no last date or rolling wording
 - **IISER Kolkata**: recruitment page found but no last date or rolling wording
@@ -27,7 +27,7 @@ Checked 105 listings: 28 updated automatically, 0 confirmed unchanged, 40 need y
 - **NIT Meghalaya**: recruitment page found but no last date or rolling wording
 - **VNIT Nagpur**: recruitment page found but no last date or rolling wording
 - **NIT Patna**: recruitment page found but no last date or rolling wording
-- **NIT Raipur**: recruitment page found but no last date or rolling wording
+- **NIT Raipur**: last date 2026-06-18 read from the advertisement (site has a broken security certificate, so not applied automatically)
 - **NIT Silchar**: recruitment page found but no last date or rolling wording
 - **NIT Tiruchirappalli**: rolling advertisement, but its latest cut-off date (2026-08-14) has passed; check whether it is still open
 - **University of Allahabad**: recruitment page found but no last date or rolling wording
@@ -78,14 +78,14 @@ Checked 105 listings: 28 updated automatically, 0 confirmed unchanged, 40 need y
 
 ## Could not be read
 
-- **IIT Bhubaneswar**: saved recruitment link did not work (ReadTimeout); homepage did not load (ReadTimeout)
 - **IIT Patna**: saved recruitment link did not work (HTTP 404); no faculty recruitment page found from the homepage
 - **IIT Ropar**: saved recruitment link did not work (no readable content); no faculty recruitment page found from the homepage
 - **IIT Tirupati**: saved recruitment link did not work (no readable content); no faculty recruitment page found from the homepage
+- **IIT Goa**: saved recruitment link did not work (ConnectTimeout); homepage did not load (ConnectTimeout)
 - **IIT Jammu**: saved recruitment link did not work (no readable content); no faculty recruitment page found from the homepage
 - **NIT Agartala**: no faculty recruitment page found from the homepage
 - **NIT Andhra Pradesh**: no faculty recruitment page found from the homepage
-- **NIT Arunachal Pradesh**: no faculty recruitment page found from the homepage
+- **NIT Arunachal Pradesh**: homepage did not load (HTTP 522)
 - **NIT Delhi**: no faculty recruitment page found from the homepage
 - **NIT Durgapur**: no faculty recruitment page found from the homepage
 - **NIT Jalandhar**: no faculty recruitment page found from the homepage
