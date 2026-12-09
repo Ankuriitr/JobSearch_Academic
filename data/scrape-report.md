@@ -1,6 +1,6 @@
-# Scrape report, 2026-12-08
+# Scrape report, 2026-12-09
 
-Checked 105 listings: 29 updated automatically, 0 confirmed unchanged, 40 need your review, 36 could not be read.
+Checked 105 listings: 28 updated automatically, 0 confirmed unchanged, 41 need your review, 36 could not be read.
 
 ## Needs your review
 
@@ -27,7 +27,8 @@ Checked 105 listings: 29 updated automatically, 0 confirmed unchanged, 40 need y
 - **NIT Kurukshetra**: recruitment page found but no last date or rolling wording
 - **NIT Meghalaya**: recruitment page found but no last date or rolling wording
 - **NIT Patna**: recruitment page found but no last date or rolling wording
-- **NIT Raipur**: recruitment page found but no last date or rolling wording
+- **NIT Raipur**: last date 2026-06-18 read from the advertisement (site has a broken security certificate, so not applied automatically)
+- **NIT Sikkim**: rolling advertisement, but its latest cut-off date (2026-12-08) has passed; check whether it is still open
 - **NIT Silchar**: recruitment page found but no last date or rolling wording
 - **NIT Tiruchirappalli**: rolling advertisement, but its latest cut-off date (2026-08-14) has passed; check whether it is still open
 - **University of Allahabad**: recruitment page found but no last date or rolling wording
@@ -62,7 +63,6 @@ Checked 105 listings: 29 updated automatically, 0 confirmed unchanged, 40 need y
 - **MNIT Jaipur**: last date 2026-03-23 read from the advertisement
 - **NIT Mizoram**: last date 2026-11-30 read from the advertisement
 - **NIT Rourkela**: last date 2026-12-20 read from the advertisement
-- **NIT Sikkim**: last date 2026-12-08 read from the advertisement
 - **SVNIT Surat**: last date 2026-12-09 read from the advertisement
 - **NITK Surathkal**: last date 2026-06-02 read from the advertisement
 - **NIT Uttarakhand**: last date 2026-12-04 read from the advertisement
@@ -85,7 +85,7 @@ Checked 105 listings: 29 updated automatically, 0 confirmed unchanged, 40 need y
 - **IIT Jammu**: saved recruitment link did not work (no readable content); no faculty recruitment page found from the homepage
 - **NIT Agartala**: no faculty recruitment page found from the homepage
 - **NIT Andhra Pradesh**: no faculty recruitment page found from the homepage
-- **NIT Arunachal Pradesh**: no faculty recruitment page found from the homepage
+- **NIT Arunachal Pradesh**: homepage did not load (HTTP 522)
 - **NIT Delhi**: no faculty recruitment page found from the homepage
 - **NIT Durgapur**: no faculty recruitment page found from the homepage
 - **NIT Jalandhar**: no faculty recruitment page found from the homepage
