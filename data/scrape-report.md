@@ -1,6 +1,6 @@
-# Scrape report, 2026-12-09
+# Scrape report, 2026-12-10
 
-Checked 105 listings: 28 updated automatically, 0 confirmed unchanged, 41 need your review, 36 could not be read.
+Checked 105 listings: 28 updated automatically, 0 confirmed unchanged, 40 need your review, 37 could not be read.
 
 ## Needs your review
 
@@ -12,7 +12,6 @@ Checked 105 listings: 28 updated automatically, 0 confirmed unchanged, 41 need y
 - **IIT Jodhpur**: rolling advertisement (site has a broken security certificate, so not applied automatically)
 - **IIT Mandi**: recruitment page found but no last date or rolling wording
 - **IIT Bhilai**: recruitment page found but no last date or rolling wording
-- **IIT Goa**: rolling advertisement, but its latest cut-off date (2026-04-15) has passed; check whether it is still open
 - **IISc Bengaluru**: recruitment page found but no last date or rolling wording
 - **IISER Pune**: recruitment page found but no last date or rolling wording
 - **IISER Kolkata**: recruitment page found but no last date or rolling wording
@@ -63,11 +62,11 @@ Checked 105 listings: 28 updated automatically, 0 confirmed unchanged, 41 need y
 - **MNIT Jaipur**: last date 2026-03-23 read from the advertisement
 - **NIT Mizoram**: last date 2026-11-30 read from the advertisement
 - **NIT Rourkela**: last date 2026-12-20 read from the advertisement
-- **SVNIT Surat**: last date 2026-12-09 read from the advertisement
+- **SVNIT Surat**: rolling advertisement
 - **NITK Surathkal**: last date 2026-06-02 read from the advertisement
 - **NIT Uttarakhand**: last date 2026-12-04 read from the advertisement
 - **University of Delhi**: last date 2026-12-10 read from the advertisement
-- **Jawaharlal Nehru University**: last date 2026-12-14 read from the advertisement
+- **Jawaharlal Nehru University**: last date 2026-12-29 read from the advertisement
 - **Indira Gandhi National Open University**: last date 2026-12-05 read from the advertisement
 - **University of Hyderabad**: last date 2026-12-24 read from the advertisement
 - **Assam University**: rolling advertisement
@@ -82,10 +81,11 @@ Checked 105 listings: 28 updated automatically, 0 confirmed unchanged, 41 need y
 - **IIT Patna**: saved recruitment link did not work (HTTP 404); no faculty recruitment page found from the homepage
 - **IIT Ropar**: saved recruitment link did not work (no readable content); no faculty recruitment page found from the homepage
 - **IIT Tirupati**: saved recruitment link did not work (no readable content); no faculty recruitment page found from the homepage
+- **IIT Goa**: saved recruitment link did not work (ConnectTimeout); homepage did not load (ConnectTimeout)
 - **IIT Jammu**: saved recruitment link did not work (no readable content); no faculty recruitment page found from the homepage
 - **NIT Agartala**: no faculty recruitment page found from the homepage
 - **NIT Andhra Pradesh**: no faculty recruitment page found from the homepage
-- **NIT Arunachal Pradesh**: homepage did not load (HTTP 522)
+- **NIT Arunachal Pradesh**: no faculty recruitment page found from the homepage
 - **NIT Delhi**: no faculty recruitment page found from the homepage
 - **NIT Durgapur**: no faculty recruitment page found from the homepage
 - **NIT Jalandhar**: no faculty recruitment page found from the homepage
