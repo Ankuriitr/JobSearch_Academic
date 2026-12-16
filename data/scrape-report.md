@@ -1,6 +1,6 @@
-# Scrape report, 2026-12-15
+# Scrape report, 2026-12-16
 
-Checked 105 listings: 28 updated automatically, 0 confirmed unchanged, 40 need your review, 37 could not be read.
+Checked 105 listings: 28 updated automatically, 0 confirmed unchanged, 41 need your review, 36 could not be read.
 
 ## Needs your review
 
@@ -13,6 +13,7 @@ Checked 105 listings: 28 updated automatically, 0 confirmed unchanged, 40 need y
 - **IIT Mandi**: recruitment page found but no last date or rolling wording
 - **IIT (ISM) Dhanbad**: recruitment page found but no last date or rolling wording
 - **IIT Bhilai**: recruitment page found but no last date or rolling wording
+- **IIT Goa**: recruitment page found but no last date or rolling wording
 - **IISc Bengaluru**: recruitment page found but no last date or rolling wording
 - **IISER Pune**: recruitment page found but no last date or rolling wording
 - **IISER Kolkata**: recruitment page found but no last date or rolling wording
@@ -30,13 +31,13 @@ Checked 105 listings: 28 updated automatically, 0 confirmed unchanged, 40 need y
 - **NIT Raipur**: recruitment page found but no last date or rolling wording
 - **NIT Sikkim**: rolling advertisement, but its latest cut-off date (2026-12-08) has passed; check whether it is still open
 - **NIT Silchar**: recruitment page found but no last date or rolling wording
+- **NIT Uttarakhand**: listed as open, but the newest advertisement found closed on 2026-12-04
 - **University of Allahabad**: recruitment page found but no last date or rolling wording
 - **Babasaheb Bhimrao Ambedkar University**: recruitment page found but no last date or rolling wording
 - **Maulana Azad National Urdu University**: recruitment page found but no last date or rolling wording
 - **Pondicherry University**: recruitment page found but no last date or rolling wording
 - **Mizoram University**: last date 2026-12-11 read from the advertisement (site has a broken security certificate, so not applied automatically)
 - **Rajiv Gandhi University**: recruitment page found but no last date or rolling wording
-- **Central University of Rajasthan**: last date 2027-01-15 read from the advertisement (site has a broken security certificate, so not applied automatically)
 - **Central University of Gujarat**: rolling advertisement, but its latest cut-off date (2026-08-20) has passed; check whether it is still open
 - **Central University of Jharkhand**: recruitment page found but no last date or rolling wording
 - **Central University of Kerala**: recruitment page found but no last date or rolling wording
@@ -55,7 +56,6 @@ Checked 105 listings: 28 updated automatically, 0 confirmed unchanged, 40 need y
 - **IIT Indore**: rolling advertisement
 - **IIT (BHU) Varanasi**: rolling advertisement
 - **IIT Palakkad**: last date 2026-12-31 read from the advertisement
-- **IIT Goa**: rolling advertisement
 - **IIT Dharwad**: last date 2027-01-26 read from the advertisement
 - **IISER Mohali**: last date 2025-09-22 read from the advertisement
 - **IISER Bhopal**: rolling advertisement
@@ -65,15 +65,16 @@ Checked 105 listings: 28 updated automatically, 0 confirmed unchanged, 40 need y
 - **SVNIT Surat**: rolling advertisement
 - **NITK Surathkal**: last date 2026-06-02 read from the advertisement
 - **NIT Tiruchirappalli**: last date 2026-12-14 read from the advertisement
-- **NIT Uttarakhand**: last date 2026-12-25 read from the advertisement
 - **University of Delhi**: last date 2026-12-10 read from the advertisement
+- **Jawaharlal Nehru University**: last date 2026-12-29 read from the advertisement
 - **Indira Gandhi National Open University**: last date 2026-12-05 read from the advertisement
 - **University of Hyderabad**: last date 2026-12-30 read from the advertisement
 - **Assam University**: rolling advertisement
 - **Manipur University**: last date 2026-12-05 read from the advertisement
+- **Central University of Rajasthan**: last date 2027-01-15 read from the advertisement
 - **Central University of Punjab**: last date 2026-11-30 read from the advertisement
 - **Mahatma Gandhi Central University**: last date 2026-12-09 read from the advertisement
-- **Central University of Karnataka**: rolling advertisement
+- **Central University of Karnataka**: last date 2026-12-26 read from the advertisement
 - **Dr. Harisingh Gour Vishwavidyalaya**: last date 2026-08-07 read from the advertisement
 
 ## Could not be read
@@ -95,11 +96,10 @@ Checked 105 listings: 28 updated automatically, 0 confirmed unchanged, 40 need y
 - **NIT Puducherry**: no faculty recruitment page found from the homepage
 - **NIT Srinagar**: no faculty recruitment page found from the homepage
 - **NIT Warangal**: no faculty recruitment page found from the homepage
-- **Jawaharlal Nehru University**: saved recruitment link did not work (ReadTimeout); homepage did not load (ReadTimeout)
 - **Jamia Millia Islamia**: no faculty recruitment page found from the homepage
 - **Banaras Hindu University**: no faculty recruitment page found from the homepage
 - **Aligarh Muslim University**: no faculty recruitment page found from the homepage
-- **English and Foreign Languages University**: homepage did not load (ConnectionError)
+- **English and Foreign Languages University**: homepage did not load (HTTP 403)
 - **Visva-Bharati**: no faculty recruitment page found from the homepage
 - **Tezpur University**: no faculty recruitment page found from the homepage
 - **North-Eastern Hill University**: no faculty recruitment page found from the homepage
