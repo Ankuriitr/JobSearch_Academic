@@ -1,6 +1,6 @@
-# Scrape report, 2026-12-17
+# Scrape report, 2026-12-18
 
-Checked 105 listings: 29 updated automatically, 0 confirmed unchanged, 40 need your review, 36 could not be read.
+Checked 105 listings: 29 updated automatically, 0 confirmed unchanged, 41 need your review, 35 could not be read.
 
 ## Needs your review
 
@@ -28,6 +28,7 @@ Checked 105 listings: 29 updated automatically, 0 confirmed unchanged, 40 need y
 - **NIT Kurukshetra**: recruitment page found but no last date or rolling wording
 - **NIT Meghalaya**: recruitment page found but no last date or rolling wording
 - **NIT Patna**: recruitment page found but no last date or rolling wording
+- **NIT Raipur**: recruitment page found but no last date or rolling wording
 - **NIT Sikkim**: rolling advertisement, but its latest cut-off date (2026-12-08) has passed; check whether it is still open
 - **NIT Silchar**: recruitment page found but no last date or rolling wording
 - **NIT Uttarakhand**: listed as open, but the newest advertisement found closed on 2026-12-04
@@ -62,7 +63,6 @@ Checked 105 listings: 29 updated automatically, 0 confirmed unchanged, 40 need y
 - **MNIT Jaipur**: last date 2026-03-23 read from the advertisement
 - **NIT Mizoram**: last date 2026-11-30 read from the advertisement
 - **NIT Rourkela**: last date 2026-12-28 read from the advertisement
-- **SVNIT Surat**: rolling advertisement
 - **NITK Surathkal**: last date 2026-06-02 read from the advertisement
 - **NIT Tiruchirappalli**: last date 2026-12-14 read from the advertisement
 - **NIT Warangal**: last date 2026-11-30 read from the advertisement
@@ -71,10 +71,11 @@ Checked 105 listings: 29 updated automatically, 0 confirmed unchanged, 40 need y
 - **Indira Gandhi National Open University**: last date 2026-12-05 read from the advertisement
 - **University of Hyderabad**: last date 2026-12-30 read from the advertisement
 - **Assam University**: rolling advertisement
+- **Manipur University**: last date 2026-12-05 read from the advertisement
 - **Central University of Rajasthan**: last date 2027-01-15 read from the advertisement
 - **Central University of Punjab**: last date 2026-11-30 read from the advertisement
 - **Mahatma Gandhi Central University**: last date 2026-12-09 read from the advertisement
-- **Central University of Karnataka**: last date 2026-12-26 read from the advertisement
+- **Central University of Karnataka**: last date 2026-12-28 read from the advertisement
 - **Dr. Harisingh Gour Vishwavidyalaya**: last date 2026-08-07 read from the advertisement
 
 ## Could not be read
@@ -85,7 +86,7 @@ Checked 105 listings: 29 updated automatically, 0 confirmed unchanged, 40 need y
 - **IIT Jammu**: saved recruitment link did not work (no readable content); no faculty recruitment page found from the homepage
 - **NIT Agartala**: no faculty recruitment page found from the homepage
 - **NIT Andhra Pradesh**: no faculty recruitment page found from the homepage
-- **NIT Delhi**: no faculty recruitment page found from the homepage
+- **NIT Delhi**: homepage did not load (ConnectTimeout)
 - **NIT Durgapur**: no faculty recruitment page found from the homepage
 - **NIT Jalandhar**: no faculty recruitment page found from the homepage
 - **NIT Jamshedpur**: no faculty recruitment page found from the homepage
@@ -93,8 +94,8 @@ Checked 105 listings: 29 updated automatically, 0 confirmed unchanged, 40 need y
 - **NIT Nagaland**: no faculty recruitment page found from the homepage
 - **VNIT Nagpur**: saved recruitment link did not work (no readable content); no faculty recruitment page found from the homepage
 - **NIT Puducherry**: no faculty recruitment page found from the homepage
-- **NIT Raipur**: saved recruitment link did not work (ReadTimeout); no faculty recruitment page found from the homepage
 - **NIT Srinagar**: no faculty recruitment page found from the homepage
+- **SVNIT Surat**: saved recruitment link did not work (ConnectTimeout); homepage did not load (ConnectTimeout)
 - **Jamia Millia Islamia**: no faculty recruitment page found from the homepage
 - **Banaras Hindu University**: no faculty recruitment page found from the homepage
 - **Aligarh Muslim University**: no faculty recruitment page found from the homepage
@@ -102,7 +103,6 @@ Checked 105 listings: 29 updated automatically, 0 confirmed unchanged, 40 need y
 - **Visva-Bharati**: no faculty recruitment page found from the homepage
 - **Tezpur University**: no faculty recruitment page found from the homepage
 - **North-Eastern Hill University**: no faculty recruitment page found from the homepage
-- **Manipur University**: saved recruitment link did not work (HTTP 522); homepage did not load (HTTP 522)
 - **Nagaland University**: no faculty recruitment page found from the homepage
 - **Sikkim University**: no faculty recruitment page found from the homepage
 - **Tripura University**: no faculty recruitment page found from the homepage
