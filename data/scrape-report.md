@@ -1,6 +1,6 @@
-# Scrape report, 2026-12-18
+# Scrape report, 2026-12-19
 
-Checked 105 listings: 29 updated automatically, 0 confirmed unchanged, 41 need your review, 35 could not be read.
+Checked 105 listings: 29 updated automatically, 0 confirmed unchanged, 40 need your review, 36 could not be read.
 
 ## Needs your review
 
@@ -28,7 +28,6 @@ Checked 105 listings: 29 updated automatically, 0 confirmed unchanged, 41 need y
 - **NIT Kurukshetra**: recruitment page found but no last date or rolling wording
 - **NIT Meghalaya**: recruitment page found but no last date or rolling wording
 - **NIT Patna**: recruitment page found but no last date or rolling wording
-- **NIT Raipur**: recruitment page found but no last date or rolling wording
 - **NIT Sikkim**: rolling advertisement, but its latest cut-off date (2026-12-08) has passed; check whether it is still open
 - **NIT Silchar**: recruitment page found but no last date or rolling wording
 - **NIT Uttarakhand**: listed as open, but the newest advertisement found closed on 2026-12-04
@@ -59,10 +58,10 @@ Checked 105 listings: 29 updated automatically, 0 confirmed unchanged, 41 need y
 - **IIT Dharwad**: last date 2027-01-26 read from the advertisement
 - **IISER Mohali**: last date 2025-09-22 read from the advertisement
 - **IISER Bhopal**: rolling advertisement
-- **NIT Arunachal Pradesh**: last date 2027-01-27 read from the advertisement
 - **MNIT Jaipur**: last date 2026-03-23 read from the advertisement
 - **NIT Mizoram**: last date 2026-11-30 read from the advertisement
 - **NIT Rourkela**: last date 2026-12-28 read from the advertisement
+- **SVNIT Surat**: rolling advertisement
 - **NITK Surathkal**: last date 2026-06-02 read from the advertisement
 - **NIT Tiruchirappalli**: last date 2026-12-14 read from the advertisement
 - **NIT Warangal**: last date 2026-11-30 read from the advertisement
@@ -82,11 +81,12 @@ Checked 105 listings: 29 updated automatically, 0 confirmed unchanged, 41 need y
 
 - **IIT Patna**: saved recruitment link did not work (HTTP 404); no faculty recruitment page found from the homepage
 - **IIT Ropar**: saved recruitment link did not work (no readable content); no faculty recruitment page found from the homepage
-- **IIT Tirupati**: saved recruitment link did not work (no readable content); no faculty recruitment page found from the homepage
+- **IIT Tirupati**: saved recruitment link did not work (ReadTimeout); homepage did not load (ReadTimeout)
 - **IIT Jammu**: saved recruitment link did not work (no readable content); no faculty recruitment page found from the homepage
 - **NIT Agartala**: no faculty recruitment page found from the homepage
 - **NIT Andhra Pradesh**: no faculty recruitment page found from the homepage
-- **NIT Delhi**: homepage did not load (ConnectTimeout)
+- **NIT Arunachal Pradesh**: saved recruitment link did not work (HTTP 522); homepage did not load (HTTP 522)
+- **NIT Delhi**: no faculty recruitment page found from the homepage
 - **NIT Durgapur**: no faculty recruitment page found from the homepage
 - **NIT Jalandhar**: no faculty recruitment page found from the homepage
 - **NIT Jamshedpur**: no faculty recruitment page found from the homepage
@@ -94,8 +94,8 @@ Checked 105 listings: 29 updated automatically, 0 confirmed unchanged, 41 need y
 - **NIT Nagaland**: no faculty recruitment page found from the homepage
 - **VNIT Nagpur**: saved recruitment link did not work (no readable content); no faculty recruitment page found from the homepage
 - **NIT Puducherry**: no faculty recruitment page found from the homepage
+- **NIT Raipur**: saved recruitment link did not work (ReadTimeout); no faculty recruitment page found from the homepage
 - **NIT Srinagar**: no faculty recruitment page found from the homepage
-- **SVNIT Surat**: saved recruitment link did not work (ConnectTimeout); homepage did not load (ConnectTimeout)
 - **Jamia Millia Islamia**: no faculty recruitment page found from the homepage
 - **Banaras Hindu University**: no faculty recruitment page found from the homepage
 - **Aligarh Muslim University**: no faculty recruitment page found from the homepage
@@ -111,7 +111,7 @@ Checked 105 listings: 29 updated automatically, 0 confirmed unchanged, 41 need y
 - **Central University of Jammu**: no faculty recruitment page found from the homepage
 - **Central University of Kashmir**: no faculty recruitment page found from the homepage
 - **Central University of South Bihar**: homepage did not load (ConnectTimeout)
-- **Central University of Odisha**: no faculty recruitment page found from the homepage
+- **Central University of Odisha**: homepage did not load (HTTP 525)
 - **Guru Ghasidas Vishwavidyalaya**: no faculty recruitment page found from the homepage
 - **HNB Garhwal University**: no faculty recruitment page found from the homepage
 - **Mahatma Gandhi Antarrashtriya Hindi Vishwavidyalaya**: no faculty recruitment page found from the homepage
