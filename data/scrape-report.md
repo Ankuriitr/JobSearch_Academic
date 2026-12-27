@@ -1,4 +1,4 @@
-# Scrape report, 2026-12-26
+# Scrape report, 2026-12-27
 
 Checked 105 listings: 30 updated automatically, 0 confirmed unchanged, 38 need your review, 37 could not be read.
 
@@ -6,13 +6,13 @@ Checked 105 listings: 30 updated automatically, 0 confirmed unchanged, 38 need y
 
 - **IIT Kharagpur**: recruitment page found but no last date or rolling wording
 - **IIT Bombay**: recruitment page found but no last date or rolling wording
-- **IIT Kanpur**: recruitment page found but no last date or rolling wording
 - **IIT Roorkee**: rolling advertisement, but its latest cut-off date (2026-01-22) has passed; check whether it is still open
 - **IIT Bhubaneswar**: rolling advertisement, but its latest cut-off date (2025-07-31) has passed; check whether it is still open
 - **IIT Hyderabad**: recruitment page found but no last date or rolling wording
 - **IIT Mandi**: recruitment page found but no last date or rolling wording
 - **IIT (ISM) Dhanbad**: recruitment page found but no last date or rolling wording
 - **IIT Bhilai**: recruitment page found but no last date or rolling wording
+- **IIT Goa**: recruitment page found but no last date or rolling wording
 - **IISc Bengaluru**: recruitment page found but no last date or rolling wording
 - **IISER Pune**: recruitment page found but no last date or rolling wording
 - **IISER Kolkata**: recruitment page found but no last date or rolling wording
@@ -46,23 +46,23 @@ Checked 105 listings: 30 updated automatically, 0 confirmed unchanged, 38 need y
 ## Updated automatically
 
 - **IIT Madras**: rolling advertisement
+- **IIT Kanpur**: rolling advertisement
 - **IIT Delhi**: last date 2026-12-31 read from the advertisement
 - **IIT Guwahati**: last date 2026-08-31 read from the advertisement
 - **IIT Gandhinagar**: rolling advertisement
 - **IIT Jodhpur**: rolling advertisement
 - **IIT Indore**: rolling advertisement
 - **IIT (BHU) Varanasi**: rolling advertisement
-- **IIT Goa**: rolling advertisement
+- **IIT Palakkad**: last date 2026-12-31 read from the advertisement
 - **IIT Dharwad**: last date 2027-01-26 read from the advertisement
 - **IISER Mohali**: last date 2025-09-22 read from the advertisement
 - **IISER Bhopal**: rolling advertisement
-- **NIT Arunachal Pradesh**: last date 2027-01-29 read from the advertisement
 - **MNIT Jaipur**: last date 2026-03-23 read from the advertisement
 - **NIT Mizoram**: last date 2026-11-30 read from the advertisement
 - **NIT Rourkela**: last date 2027-01-03 read from the advertisement
 - **SVNIT Surat**: rolling advertisement
 - **NITK Surathkal**: last date 2026-06-02 read from the advertisement
-- **NIT Uttarakhand**: last date 2026-12-25 read from the advertisement
+- **NIT Uttarakhand**: last date 2026-12-04 read from the advertisement
 - **NIT Warangal**: last date 2026-11-30 read from the advertisement
 - **University of Delhi**: last date 2027-01-02 read from the advertisement
 - **Jawaharlal Nehru University**: last date 2027-04-01 read from the advertisement
@@ -80,11 +80,11 @@ Checked 105 listings: 30 updated automatically, 0 confirmed unchanged, 38 need y
 
 - **IIT Patna**: saved recruitment link did not work (HTTP 404); no faculty recruitment page found from the homepage
 - **IIT Ropar**: saved recruitment link did not work (no readable content); no faculty recruitment page found from the homepage
-- **IIT Palakkad**: saved recruitment link did not work (ConnectTimeout); homepage did not load (ConnectTimeout)
 - **IIT Tirupati**: saved recruitment link did not work (no readable content); no faculty recruitment page found from the homepage
 - **IIT Jammu**: saved recruitment link did not work (no readable content); no faculty recruitment page found from the homepage
 - **NIT Agartala**: no faculty recruitment page found from the homepage
 - **NIT Andhra Pradesh**: no faculty recruitment page found from the homepage
+- **NIT Arunachal Pradesh**: saved recruitment link did not work (HTTP 522); homepage did not load (HTTP 522)
 - **NIT Delhi**: no faculty recruitment page found from the homepage
 - **NIT Durgapur**: no faculty recruitment page found from the homepage
 - **NIT Jalandhar**: no faculty recruitment page found from the homepage
@@ -100,7 +100,7 @@ Checked 105 listings: 30 updated automatically, 0 confirmed unchanged, 38 need y
 - **Banaras Hindu University**: no faculty recruitment page found from the homepage
 - **Aligarh Muslim University**: no faculty recruitment page found from the homepage
 - **English and Foreign Languages University**: homepage did not load (HTTP 403)
-- **Visva-Bharati**: homepage did not load (ConnectTimeout)
+- **Visva-Bharati**: no faculty recruitment page found from the homepage
 - **Tezpur University**: no faculty recruitment page found from the homepage
 - **North-Eastern Hill University**: no faculty recruitment page found from the homepage
 - **Nagaland University**: no faculty recruitment page found from the homepage
