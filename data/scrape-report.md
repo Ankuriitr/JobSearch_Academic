@@ -1,6 +1,6 @@
-# Scrape report, 2026-12-28
+# Scrape report, 2026-12-29
 
-Checked 105 listings: 31 updated automatically, 0 confirmed unchanged, 38 need your review, 36 could not be read.
+Checked 105 listings: 31 updated automatically, 0 confirmed unchanged, 37 need your review, 37 could not be read.
 
 ## Needs your review
 
@@ -12,7 +12,6 @@ Checked 105 listings: 31 updated automatically, 0 confirmed unchanged, 38 need y
 - **IIT Mandi**: recruitment page found but no last date or rolling wording
 - **IIT (ISM) Dhanbad**: recruitment page found but no last date or rolling wording
 - **IIT Bhilai**: recruitment page found but no last date or rolling wording
-- **IIT Goa**: rolling advertisement, but its latest cut-off date (2026-04-15) has passed; check whether it is still open
 - **IISc Bengaluru**: recruitment page found but no last date or rolling wording
 - **IISER Pune**: recruitment page found but no last date or rolling wording
 - **IISER Kolkata**: recruitment page found but no last date or rolling wording
@@ -26,7 +25,7 @@ Checked 105 listings: 31 updated automatically, 0 confirmed unchanged, 38 need y
 - **NIT Kurukshetra**: recruitment page found but no last date or rolling wording
 - **NIT Meghalaya**: recruitment page found but no last date or rolling wording
 - **NIT Patna**: recruitment page found but no last date or rolling wording
-- **NIT Raipur**: recruitment page found but no last date or rolling wording
+- **NIT Raipur**: last date 2026-06-18 read from the advertisement (site has a broken security certificate, so not applied automatically)
 - **NIT Silchar**: recruitment page found but no last date or rolling wording
 - **NIT Tiruchirappalli**: rolling advertisement, but its latest cut-off date (2026-08-14) has passed; check whether it is still open
 - **University of Allahabad**: recruitment page found but no last date or rolling wording
@@ -68,13 +67,13 @@ Checked 105 listings: 31 updated automatically, 0 confirmed unchanged, 38 need y
 - **University of Delhi**: last date 2027-01-02 read from the advertisement
 - **Jawaharlal Nehru University**: last date 2027-04-01 read from the advertisement
 - **Indira Gandhi National Open University**: last date 2026-12-05 read from the advertisement
-- **University of Hyderabad**: last date 2026-12-30 read from the advertisement
+- **University of Hyderabad**: last date 2027-01-08 read from the advertisement
 - **Assam University**: rolling advertisement
 - **Manipur University**: last date 2026-12-05 read from the advertisement
 - **Central University of Rajasthan**: last date 2027-01-15 read from the advertisement
 - **Central University of Punjab**: last date 2026-11-30 read from the advertisement
 - **Mahatma Gandhi Central University**: last date 2026-12-09 read from the advertisement
-- **Central University of Karnataka**: last date 2026-12-28 read from the advertisement
+- **Central University of Karnataka**: rolling advertisement
 - **Dr. Harisingh Gour Vishwavidyalaya**: last date 2026-08-07 read from the advertisement
 
 ## Could not be read
@@ -82,13 +81,14 @@ Checked 105 listings: 31 updated automatically, 0 confirmed unchanged, 38 need y
 - **IIT Patna**: saved recruitment link did not work (HTTP 404); no faculty recruitment page found from the homepage
 - **IIT Ropar**: saved recruitment link did not work (no readable content); no faculty recruitment page found from the homepage
 - **IIT Tirupati**: saved recruitment link did not work (no readable content); no faculty recruitment page found from the homepage
+- **IIT Goa**: saved recruitment link did not work (ConnectTimeout); homepage did not load (ConnectTimeout)
 - **IIT Jammu**: saved recruitment link did not work (no readable content); no faculty recruitment page found from the homepage
 - **NIT Agartala**: no faculty recruitment page found from the homepage
 - **NIT Andhra Pradesh**: no faculty recruitment page found from the homepage
 - **NIT Delhi**: no faculty recruitment page found from the homepage
 - **NIT Durgapur**: no faculty recruitment page found from the homepage
 - **NIT Hamirpur**: saved recruitment link did not work (ConnectTimeout); homepage did not load (ConnectTimeout)
-- **NIT Jalandhar**: no faculty recruitment page found from the homepage
+- **NIT Jalandhar**: homepage did not load (ConnectTimeout)
 - **NIT Jamshedpur**: no faculty recruitment page found from the homepage
 - **NIT Manipur**: homepage did not load (HTTP 404)
 - **NIT Nagaland**: no faculty recruitment page found from the homepage
